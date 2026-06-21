@@ -1,0 +1,51 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;   /* Window background */
+}
+
+/* Dashboard */
+.dashboard{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+/* Common Card Style */
+.data{
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.data:hover{
+    transform: translateY(-10px);
+}
+
+/* Temperature */
+.data:nth-child(1){
+    background: linear-gradient(135deg, #ff66c4, #c44dff);
+}
+
+/* Humidity */
+.data:nth-child(2){
+    background: linear-gradient(135deg, #ff85d8, #9d4edd);
+}
+
+/* Gas */
+.data:nth-child(3){
+    background: linear-gradient(135deg, #d633ff, #7b2cbf);
+}
+
+/* Values */
+.data p{
+    font-size: 40px;
+    font-weight: bold;
+}
